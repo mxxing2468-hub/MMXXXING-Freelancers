@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>20 Essential Online Jobs Portfolio</title>
+    <!-- Load Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for background and font */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+            color: #1e293b;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header and Navigation -->
+    <header class="bg-white shadow-lg sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold text-blue-600">
+                Online Career Hub
+            </h1>
+            <nav>
+                <a href="#jobs-list" class="text-sm font-medium text-gray-700 hover:text-blue-600 transition duration-150 ease-in-out">20 Jobs</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="flex-grow">
+        <section class="bg-blue-600 text-white py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl sm:text-5xl lg:text-6xl font-black mb-4 leading-tight">
+                    Your Path to Remote Success
+                </h2>
+                <p class="text-xl sm:text-2xl font-light max-w-3xl mx-auto mb-8">
+                    Explore 20 high-demand online jobs and find the perfect role to launch your digital career.
+                </p>
+                <a href="#jobs-list" class="inline-block bg-white text-blue-600 font-bold py-3 px-8 rounded-full shadow-xl hover:bg-gray-100 transition duration-300 ease-in-out transform hover:scale-105">
+                    Start Exploring
+                </a>
+            </div>
+        </section>
+
+        <!-- Online Jobs List Section -->
+        <section id="jobs-list" class="py-16 sm:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-3xl sm:text-4xl font-bold text-center mb-12 text-gray-800">
+                    The Top 20 Online Jobs
+                </h3>
+
+                <!-- Responsive Grid Layout for Jobs -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Job Card Template (20 total) -->
+
+                    <!-- Job 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">1. Virtual Assistant (VA)</h4>
+                        <p class="text-gray-600">Provide administrative, creative, or technical assistance to clients remotely. Requires strong organizational skills.</p>
+                    </div>
+
+                    <!-- Job 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">2. Freelance Writer</h4>
+                        <p class="text-gray-600">Create blog posts, articles, web copy, or marketing materials for various industries. Requires excellent grammar and research.</p>
+                    </div>
+
+                    <!-- Job 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">3. Web Developer</h4>
+                        <p class="text-gray-600">Build and maintain websites and web applications using languages like HTML, CSS, JavaScript, and backend frameworks.</p>
+                    </div>
+
+                    <!-- Job 4 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">4. Graphic Designer</h4>
+                        <p class="text-gray-600">Create visual concepts, such as logos, brochures, and website graphics, using design software.</p>
+                    </div>
+
+                    <!-- Job 5 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">5. Social Media Manager</h4>
+                        <p class="text-gray-600">Manage social media accounts, create content calendars, and engage with followers for brands and businesses.</p>
+                    </div>
+
+                    <!-- Job 6 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">6. Online Tutor / Teacher</h4>
+                        <p class="text-gray-600">Teach subjects, languages, or skills to students of all ages through video conferencing platforms.</p>
+                    </div>
+
+                    <!-- Job 7 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">7. SEO Specialist</h4>
+                        <p class="text-gray-600">Optimize website content and structure to rank higher in search engine results like Google.</p>
+                    </div>
+
+                    <!-- Job 8 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">8. Data Entry Specialist</h4>
+                        <p class="text-gray-600">Input, update, and manage data within spreadsheets, databases, or online systems accurately.</p>
+                    </div>
+
+                    <!-- Job 9 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">10. Video Editor</h4>
+                        <p class="text-gray-600">Edit raw video footage into polished, engaging content for YouTube, social media, or corporate clients.</p>
+                    </div>
+
+                    <!-- Job 10 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">10. Customer Service Rep (Remote)</h4>
+                        <p class="text-gray-600">Handle customer inquiries, complaints, and requests via phone, email, or chat from home.</p>
+                    </div>
+
+                    <!-- Job 11 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">11. Proofreader/Editor</h4>
+                        <p class="text-gray-600">Review and correct written content for grammar, spelling, punctuation, and style consistency.</p>
+                    </div>
+
+                    <!-- Job 12 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">12. UX/UI Designer</h4>
+                        <p class="text-gray-600">Design the user experience (UX) and visual interface (UI) for software applications and websites.</p>
+                    </div>
+
+                    <!-- Job 13 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">13. Transcriber</h4>
+                        <p class="text-gray-600">Convert audio or video recordings into written text documents accurately and efficiently.</p>
+                    </div>
+
+                    <!-- Job 14 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">14. Digital Marketing Consultant</h4>
+                        <p class="text-gray-600">Advise businesses on digital strategies, including advertising, email marketing, and analytics.</p>
+                    </div>
+
+                    <!-- Job 15 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">15. Affiliate Marketer</h4>
+                        <p class="text-gray-600">Promote other companies' products and earn a commission on sales made through your referrals.</p>
+                    </div>
+
+                    <!-- Job 16 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">16. Software Tester (QA)</h4>
+                        <p class="text-gray-600">Test software applications to identify and report bugs and ensure quality before release.</p>
+                    </div>
+
+                    <!-- Job 17 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">17. Financial Analyst (Remote)</h4>
+                        <p class="text-gray-600">Analyze financial data, prepare reports, and provide strategic financial advice to companies.</p>
+                    </div>
+
+                    <!-- Job 18 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">18. E-commerce Store Owner</h4>
+                        <p class="text-gray-600">Manage an online shop, handling product sourcing, marketing, and order fulfillment (e.g., dropshipping).</p>
+                    </div>
+
+                    <!-- Job 19 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">19. Translator / Interpreter</h4>
+                        <p class="text-gray-600">Convert written or spoken communication from one language to another for clients.</p>
+                    </div>
+
+                    <!-- Job 20 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">20. Podcast Producer / Editor</h4>
+                        <p class="text-gray-600">Manage the recording, editing, mixing, and publishing process for podcasts.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="bg-blue-50 py-12 sm:py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h3 class="text-2xl font-bold text-gray-800 mb-4">Ready to Start Your Remote Career?</h3>
+                <p class="text-lg text-gray-600 mb-6">Pick a job, start learning, and build your portfolio!</p>
+                <a href="#" class="inline-block bg-blue-600 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-blue-700 transition duration-300">
+                    Get Started Today
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; <span id="year"></span> Online Career Hub. All rights reserved.</p>
+            <p class="mt-2">Created for a Portfolio Showcase.</p>
+        </div>
+    </footer>
+
+    <!-- Simple JavaScript to dynamically set the current year -->
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>20 Essential Online Jobs Portfolio</title>
+    <!-- Load Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for background and font */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+            color: #1e293b;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header and Navigation -->
+    <header class="bg-white shadow-lg sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold text-blue-600">
+                Online Career Hub
+            </h1>
+            <nav>
+                <a href="#jobs-list" class="text-sm font-medium text-gray-700 hover:text-blue-600 transition duration-150 ease-in-out">20 Jobs</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="flex-grow">
+        <section class="bg-blue-600 text-white py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl sm:text-5xl lg:text-6xl font-black mb-4 leading-tight">
+                    Your Path to Remote Success
+                </h2>
+                <p class="text-xl sm:text-2xl font-light max-w-3xl mx-auto mb-8">
+                    Explore 20 high-demand online jobs and find the perfect role to launch your digital career.
+                </p>
+                <a href="#jobs-list" class="inline-block bg-white text-blue-600 font-bold py-3 px-8 rounded-full shadow-xl hover:bg-gray-100 transition duration-300 ease-in-out transform hover:scale-105">
+                    Start Exploring
+                </a>
+            </div>
+        </section>
+
+        <!-- Online Jobs List Section -->
+        <section id="jobs-list" class="py-16 sm:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-3xl sm:text-4xl font-bold text-center mb-12 text-gray-800">
+                    The Top 20 Online Jobs
+                </h3>
+
+                <!-- Responsive Grid Layout for Jobs -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Job Card Template (20 total) -->
+
+                    <!-- Job 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">1. Virtual Assistant (VA)</h4>
+                        <p class="text-gray-600">Provide administrative, creative, or technical assistance to clients remotely. Requires strong organizational skills.</p>
+                    </div>
+
+                    <!-- Job 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">2. Freelance Writer</h4>
+                        <p class="text-gray-600">Create blog posts, articles, web copy, or marketing materials for various industries. Requires excellent grammar and research.</p>
+                    </div>
+
+                    <!-- Job 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">3. Web Developer</h4>
+                        <p class="text-gray-600">Build and maintain websites and web applications using languages like HTML, CSS, JavaScript, and backend frameworks.</p>
+                    </div>
+
+                    <!-- Job 4 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">4. Graphic Designer</h4>
+                        <p class="text-gray-600">Create visual concepts, such as logos, brochures, and website graphics, using design software.</p>
+                    </div>
+
+                    <!-- Job 5 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">5. Social Media Manager</h4>
+                        <p class="text-gray-600">Manage social media accounts, create content calendars, and engage with followers for brands and businesses.</p>
+                    </div>
+
+                    <!-- Job 6 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">6. Online Tutor / Teacher</h4>
+                        <p class="text-gray-600">Teach subjects, languages, or skills to students of all ages through video conferencing platforms.</p>
+                    </div>
+
+                    <!-- Job 7 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">7. SEO Specialist</h4>
+                        <p class="text-gray-600">Optimize website content and structure to rank higher in search engine results like Google.</p>
+                    </div>
+
+                    <!-- Job 8 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">8. Data Entry Specialist</h4>
+                        <p class="text-gray-600">Input, update, and manage data within spreadsheets, databases, or online systems accurately.</p>
+                    </div>
+
+                    <!-- Job 9 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">10. Video Editor</h4>
+                        <p class="text-gray-600">Edit raw video footage into polished, engaging content for YouTube, social media, or corporate clients.</p>
+                    </div>
+
+                    <!-- Job 10 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">10. Customer Service Rep (Remote)</h4>
+                        <p class="text-gray-600">Handle customer inquiries, complaints, and requests via phone, email, or chat from home.</p>
+                    </div>
+
+                    <!-- Job 11 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">11. Proofreader/Editor</h4>
+                        <p class="text-gray-600">Review and correct written content for grammar, spelling, punctuation, and style consistency.</p>
+                    </div>
+
+                    <!-- Job 12 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">12. UX/UI Designer</h4>
+                        <p class="text-gray-600">Design the user experience (UX) and visual interface (UI) for software applications and websites.</p>
+                    </div>
+
+                    <!-- Job 13 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">13. Transcriber</h4>
+                        <p class="text-gray-600">Convert audio or video recordings into written text documents accurately and efficiently.</p>
+                    </div>
+
+                    <!-- Job 14 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">14. Digital Marketing Consultant</h4>
+                        <p class="text-gray-600">Advise businesses on digital strategies, including advertising, email marketing, and analytics.</p>
+                    </div>
+
+                    <!-- Job 15 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">15. Affiliate Marketer</h4>
+                        <p class="text-gray-600">Promote other companies' products and earn a commission on sales made through your referrals.</p>
+                    </div>
+
+                    <!-- Job 16 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">16. Software Tester (QA)</h4>
+                        <p class="text-gray-600">Test software applications to identify and report bugs and ensure quality before release.</p>
+                    </div>
+
+                    <!-- Job 17 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">17. Financial Analyst (Remote)</h4>
+                        <p class="text-gray-600">Analyze financial data, prepare reports, and provide strategic financial advice to companies.</p>
+                    </div>
+
+                    <!-- Job 18 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">18. E-commerce Store Owner</h4>
+                        <p class="text-gray-600">Manage an online shop, handling product sourcing, marketing, and order fulfillment (e.g., dropshipping).</p>
+                    </div>
+
+                    <!-- Job 19 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">19. Translator / Interpreter</h4>
+                        <p class="text-gray-600">Convert written or spoken communication from one language to another for clients.</p>
+                    </div>
+
+                    <!-- Job 20 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-blue-500">
+                        <h4 class="text-xl font-semibold mb-2 text-gray-900">20. Podcast Producer / Editor</h4>
+                        <p class="text-gray-600">Manage the recording, editing, mixing, and publishing process for podcasts.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="bg-blue-50 py-12 sm:py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h3 class="text-2xl font-bold text-gray-800 mb-4">Ready to Start Your Remote Career?</h3>
+                <p class="text-lg text-gray-600 mb-6">Pick a job, start learning, and build your portfolio!</p>
+                <a href="#" class="inline-block bg-blue-600 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-blue-700 transition duration-300">
+                    Get Started Today
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; <span id="year"></span> Online Career Hub. All rights reserved.</p>
+            <p class="mt-2">Created for a Portfolio Showcase.</p>
+        </div>
+    </footer>
+
+    <!-- Simple JavaScript to dynamically set the current year -->
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
+
